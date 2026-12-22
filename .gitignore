@@ -1,0 +1,7 @@
+/target
+*.log
+.env
+*.pfx
+*.p12
+*.key
+/Releases

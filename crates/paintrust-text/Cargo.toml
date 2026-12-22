@@ -1,0 +1,8 @@
+[package]
+name = "paintrust-text"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+paintrust-core = { path = "../paintrust-core" }

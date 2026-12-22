@@ -1,0 +1,13 @@
+[package]
+name = "paintrust-app"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+paintrust-core = { path = "../paintrust-core" }
+paintrust-tools = { path = "../paintrust-tools" }
+paintrust-render = { path = "../paintrust-render" }
+paintrust-ui = { path = "../paintrust-ui" }
+paintrust-platform = { path = "../paintrust-platform" }
+paintrust-update = { path = "../paintrust-update" }
